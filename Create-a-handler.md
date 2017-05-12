@@ -31,8 +31,13 @@ constructor(server) {
 
 }
 ```
+If you prefer change service to use in base handler instead of *crud*, you need define inside a constructor the service to use:
 
-4. export the handler
+```javascript
+this.service = this.getService('other-service');
+```
+
+5. Export the handler
 
 ```javascript
 module.exports = AddressHandler;
