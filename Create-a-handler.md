@@ -25,9 +25,9 @@ constructor(server) {
 
     this.serializer = 'addresses'; //set the serializer to use, by default it not set
 
-    this.model = this.em.getModel('address'); //set the entity model to pass to service
+    this.model = 'address'; //set the entity model to pass to service
 
-    this.relatedEntities = null; //set the others model that entity model has relationships example:[this.em.getModel('phone'), this.em.getModel('street')]
+    this.relatedEntities = null; //set the others model that entity model has relationships example:['phone', 'street']
 
 }
 ```
